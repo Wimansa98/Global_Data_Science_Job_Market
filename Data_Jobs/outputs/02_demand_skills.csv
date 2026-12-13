@@ -1,0 +1,101 @@
+job_title_short,skills,demand_counts,total_postings,skill_percentage,skills_rank
+Business Analyst,sql,34641,101167,34.2,1
+Business Analyst,excel,32470,101167,32.1,2
+Business Analyst,power bi,19173,101167,19.0,3
+Business Analyst,tableau,18871,101167,18.7,4
+Business Analyst,python,17083,101167,16.9,5
+Business Analyst,powerpoint,8461,101167,8.4,6
+Business Analyst,r,7933,101167,7.8,7
+Business Analyst,word,6725,101167,6.6,8
+Business Analyst,sas,6688,101167,6.6,9
+Business Analyst,sap,6575,101167,6.5,10
+Cloud Engineer,python,7052,29710,23.7,1
+Cloud Engineer,aws,6733,29710,22.7,2
+Cloud Engineer,azure,6602,29710,22.2,3
+Cloud Engineer,sql,5168,29710,17.4,4
+Cloud Engineer,terraform,3365,29710,11.3,5
+Cloud Engineer,kubernetes,3312,29710,11.1,6
+Cloud Engineer,linux,3031,29710,10.2,7
+Cloud Engineer,java,2597,29710,8.7,8
+Cloud Engineer,gcp,2535,29710,8.5,9
+Cloud Engineer,docker,2211,29710,7.4,10
+Data Analyst,sql,180369,408640,44.1,1
+Data Analyst,excel,131822,408640,32.3,2
+Data Analyst,python,116082,408640,28.4,3
+Data Analyst,tableau,90588,408640,22.2,4
+Data Analyst,power bi,84353,408640,20.6,5
+Data Analyst,r,58385,408640,14.3,6
+Data Analyst,sas,50742,408640,12.4,7
+Data Analyst,powerpoint,25316,408640,6.2,8
+Data Analyst,word,25111,408640,6.1,9
+Data Analyst,azure,21613,408640,5.3,10
+Data Engineer,sql,233132,391957,59.5,1
+Data Engineer,python,224102,391957,57.2,2
+Data Engineer,aws,130205,391957,33.2,3
+Data Engineer,azure,128822,391957,32.9,4
+Data Engineer,spark,106904,391957,27.3,5
+Data Engineer,java,69657,391957,17.8,6
+Data Engineer,databricks,63012,391957,16.1,7
+Data Engineer,snowflake,60379,391957,15.4,8
+Data Engineer,scala,57079,391957,14.6,9
+Data Engineer,kafka,56410,391957,14.4,10
+Data Scientist,python,208130,331002,62.9,1
+Data Scientist,sql,144332,331002,43.6,2
+Data Scientist,r,102961,331002,31.1,3
+Data Scientist,tableau,52004,331002,15.7,4
+Data Scientist,aws,51472,331002,15.6,5
+Data Scientist,sas,49306,331002,14.9,6
+Data Scientist,spark,43170,331002,13.0,7
+Data Scientist,azure,43119,331002,13.0,8
+Data Scientist,tensorflow,37255,331002,11.3,9
+Data Scientist,excel,31243,331002,9.4,10
+Machine Learning Engineer,python,26419,39628,66.7,1
+Machine Learning Engineer,pytorch,12596,39628,31.8,2
+Machine Learning Engineer,tensorflow,12121,39628,30.6,3
+Machine Learning Engineer,aws,11508,39628,29.0,4
+Machine Learning Engineer,sql,9125,39628,23.0,5
+Machine Learning Engineer,azure,8698,39628,21.9,6
+Machine Learning Engineer,docker,6890,39628,17.4,7
+Machine Learning Engineer,spark,6403,39628,16.2,8
+Machine Learning Engineer,kubernetes,6097,39628,15.4,9
+Machine Learning Engineer,scikit-learn,5943,39628,15.0,10
+Senior Data Analyst,sql,34222,59383,57.6,1
+Senior Data Analyst,python,22460,59383,37.8,2
+Senior Data Analyst,tableau,18945,59383,31.9,3
+Senior Data Analyst,excel,15320,59383,25.8,4
+Senior Data Analyst,power bi,12709,59383,21.4,5
+Senior Data Analyst,r,11837,59383,19.9,6
+Senior Data Analyst,sas,9264,59383,15.6,7
+Senior Data Analyst,azure,4728,59383,8.0,8
+Senior Data Analyst,aws,4545,59383,7.7,9
+Senior Data Analyst,snowflake,4181,59383,7.0,10
+Senior Data Engineer,python,58438,91295,64.0,1
+Senior Data Engineer,sql,58046,91295,63.6,2
+Senior Data Engineer,aws,38882,91295,42.6,3
+Senior Data Engineer,azure,34320,91295,37.6,4
+Senior Data Engineer,spark,31637,91295,34.7,5
+Senior Data Engineer,java,19939,91295,21.8,6
+Senior Data Engineer,snowflake,19611,91295,21.5,7
+Senior Data Engineer,kafka,18835,91295,20.6,8
+Senior Data Engineer,databricks,17881,91295,19.6,9
+Senior Data Engineer,scala,17426,91295,19.1,10
+Senior Data Scientist,python,47790,70877,67.4,1
+Senior Data Scientist,sql,34838,70877,49.2,2
+Senior Data Scientist,r,22062,70877,31.1,3
+Senior Data Scientist,aws,14845,70877,20.9,4
+Senior Data Scientist,azure,11896,70877,16.8,5
+Senior Data Scientist,spark,11376,70877,16.1,6
+Senior Data Scientist,tableau,10632,70877,15.0,7
+Senior Data Scientist,sas,10590,70877,14.9,8
+Senior Data Scientist,tensorflow,9777,70877,13.8,9
+Senior Data Scientist,pytorch,8879,70877,12.5,10
+Software Engineer,python,31525,92271,34.2,1
+Software Engineer,sql,24951,92271,27.0,2
+Software Engineer,aws,21122,92271,22.9,3
+Software Engineer,java,19677,92271,21.3,4
+Software Engineer,azure,15035,92271,16.3,5
+Software Engineer,kubernetes,12737,92271,13.8,6
+Software Engineer,docker,11795,92271,12.8,7
+Software Engineer,linux,9701,92271,10.5,8
+Software Engineer,javascript,9522,92271,10.3,9
+Software Engineer,git,8839,92271,9.6,10
