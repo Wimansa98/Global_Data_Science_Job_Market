@@ -1,0 +1,118 @@
+job_title_short,skills,salary_postings,median_salary,pay_rank
+Business Analyst,outlook,43,75350.0,1
+Business Analyst,bigquery,45,79200.0,2
+Business Analyst,windows,32,83750.0,3
+Business Analyst,qlik,37,85000.0,4
+Business Analyst,sheets,28,86250.0,5
+Business Analyst,powerpoint,176,86450.0,6
+Business Analyst,"c#",72,87000.0,7
+Business Analyst,mysql,96,87000.0,7
+Business Analyst,sql server,198,87000.0,7
+Business Analyst,postgresql,74,87000.0,7
+Business Analyst,oracle,175,87000.0,7
+Business Analyst,java,126,87000.0,7
+Cloud Engineer,azure,55,110400.0,1
+Cloud Engineer,sql,67,112500.0,2
+Cloud Engineer,java,31,120000.0,3
+Cloud Engineer,aws,66,120750.0,4
+Cloud Engineer,python,107,127500.0,5
+Cloud Engineer,gdpr,27,127500.0,5
+Cloud Engineer,kafka,34,127500.0,5
+Cloud Engineer,linux,41,127500.0,5
+Cloud Engineer,mongodb,26,182500.0,9
+Data Analyst,spreadsheet,206,67878.0,1
+Data Analyst,css,89,74369.0,2
+Data Analyst,smartsheet,45,75000.0,3
+Data Analyst,outlook,410,75000.0,3
+Data Analyst,terminal,97,75000.0,3
+Data Analyst,word,1101,76650.0,6
+Data Analyst,html,138,77500.0,7
+Data Analyst,keras,38,78755.0,8
+Data Analyst,microsoft teams,33,79416.0,9
+Data Analyst,sheets,304,80000.0,10
+Data Analyst,firebase,34,80000.0,10
+Data Analyst,ms access,134,80000.0,10
+Data Engineer,matlab,76,104450.0,1
+Data Engineer,yarn,58,104764.0,2
+Data Engineer,powerpoint,62,108750.0,3
+Data Engineer,vmware,32,109606.0,4
+Data Engineer,ssrs,285,110000.0,5
+Data Engineer,cognos,53,110000.0,5
+Data Engineer,sas,568,111808.0,7
+Data Engineer,vba,38,114000.0,8
+Data Engineer,windows,181,114000.0,8
+Data Engineer,crystal,28,115000.0,10
+Data Engineer,db2,119,115000.0,10
+Data Engineer,t-sql,263,115000.0,10
+Data Scientist,sap,227,94200.0,1
+Data Scientist,cognos,34,100000.0,2
+Data Scientist,visual basic,26,100000.0,2
+Data Scientist,crystal,41,100000.0,2
+Data Scientist,ms access,27,100000.0,2
+Data Scientist,ssrs,48,100450.0,6
+Data Scientist,outlook,81,103500.0,7
+Data Scientist,spring,193,104000.0,8
+Data Scientist,ssis,92,105870.0,9
+Data Scientist,assembly,31,107000.0,10
+Machine Learning Engineer,excel,109,65000.0,1
+Machine Learning Engineer,power bi,83,65000.0,1
+Machine Learning Engineer,sas,26,89100.0,3
+Machine Learning Engineer,terraform,67,90000.0,4
+Machine Learning Engineer,bash,31,90000.0,4
+Machine Learning Engineer,mysql,26,102849.0,6
+Machine Learning Engineer,nosql,72,115000.0,7
+Machine Learning Engineer,azure,275,119550.0,8
+Machine Learning Engineer,matlab,32,120000.0,9
+Machine Learning Engineer,tableau,35,120000.0,9
+Senior Data Analyst,tensorflow,36,80671.0,1
+Senior Data Analyst,scikit-learn,41,82500.0,2
+Senior Data Analyst,dax,71,83025.0,3
+Senior Data Analyst,outlook,41,90000.0,4
+Senior Data Analyst,numpy,33,94130.0,5
+Senior Data Analyst,microstrategy,34,98012.0,6
+Senior Data Analyst,mysql,58,98950.0,7
+Senior Data Analyst,postgresql,38,99500.0,8
+Senior Data Analyst,play framework,40,100000.0,9
+Senior Data Analyst,kubernetes,53,100000.0,9
+Senior Data Analyst,java,97,100000.0,9
+Senior Data Analyst,cassandra,48,100000.0,9
+Senior Data Analyst,docker,53,100000.0,9
+Senior Data Analyst,spring,51,100000.0,9
+Senior Data Analyst,nosql,77,100000.0,9
+Senior Data Analyst,db2,27,100000.0,9
+Senior Data Analyst,gcp,102,100000.0,9
+Senior Data Analyst,scala,91,100000.0,9
+Senior Data Analyst,visio,29,100000.0,9
+Senior Data Analyst,sql server,211,100000.0,9
+Senior Data Analyst,azure,215,100000.0,9
+Senior Data Engineer,kotlin,34,110500.0,1
+Senior Data Engineer,microstrategy,35,110500.0,1
+Senior Data Engineer,unity,33,110500.0,1
+Senior Data Engineer,confluence,76,121250.0,4
+Senior Data Engineer,jira,118,125000.0,5
+Senior Data Engineer,windows,35,131000.0,6
+Senior Data Engineer,ssrs,54,131500.0,7
+Senior Data Engineer,alteryx,29,131500.0,7
+Senior Data Engineer,sql server,310,132500.0,9
+Senior Data Engineer,sas,98,132500.0,9
+Senior Data Scientist,unix,37,112116.0,1
+Senior Data Scientist,shell,39,112116.0,1
+Senior Data Scientist,ruby,26,113500.0,3
+Senior Data Scientist,qlik,29,125000.0,4
+Senior Data Scientist,alteryx,47,125000.0,4
+Senior Data Scientist,sql server,67,127500.0,6
+Senior Data Scientist,oracle,93,127500.0,6
+Senior Data Scientist,mongodb,60,132549.0,8
+Senior Data Scientist,postgresql,45,132947.0,9
+Senior Data Scientist,sas,526,135145.0,10
+Senior Data Scientist,spss,65,135145.0,10
+Software Engineer,dax,27,80850.0,1
+Software Engineer,css,41,91712.0,2
+Software Engineer,numpy,51,92000.0,3
+Software Engineer,fastapi,69,92000.0,3
+Software Engineer,pandas,63,92000.0,3
+Software Engineer,power bi,105,96150.0,6
+Software Engineer,windows,32,98750.0,7
+Software Engineer,angular,42,98750.0,7
+Software Engineer,excel,106,99150.0,9
+Software Engineer,pytorch,45,99150.0,9
