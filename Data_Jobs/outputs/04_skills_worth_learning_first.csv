@@ -1,0 +1,208 @@
+job_title_short,skills,demand,demand_prec,median_salary,salary_postings
+Business Analyst,sql,34641,34.2,97500.0,1034
+Business Analyst,excel,32470,32.1,87778.0,640
+Business Analyst,power bi,19173,19.0,93600.0,470
+Business Analyst,tableau,18871,18.7,100000.0,576
+Business Analyst,python,17083,16.9,103000.0,603
+Business Analyst,powerpoint,8461,8.4,86450.0,176
+Business Analyst,r,7933,7.8,105000.0,236
+Business Analyst,sas,6688,6.6,106300.0,228
+Business Analyst,word,6725,6.6,90000.0,161
+Business Analyst,sap,6575,6.5,103900.0,101
+Business Analyst,azure,5304,5.2,135000.0,130
+Cloud Engineer,python,7052,23.7,127500.0,107
+Cloud Engineer,aws,6733,22.7,120750.0,66
+Cloud Engineer,azure,6602,22.2,110400.0,55
+Cloud Engineer,sql,5168,17.4,112500.0,67
+Cloud Engineer,linux,3031,10.2,127500.0,41
+Cloud Engineer,java,2597,8.7,120000.0,31
+Data Analyst,sql,180369,44.1,95000.0,6918
+Data Analyst,excel,131822,32.3,82500.0,5971
+Data Analyst,python,116082,28.4,98650.0,4475
+Data Analyst,tableau,90588,22.2,95000.0,3854
+Data Analyst,power bi,84353,20.6,88572.0,2846
+Data Analyst,r,58385,14.3,95000.0,2480
+Data Analyst,sas,50742,12.4,90000.0,2186
+Data Analyst,powerpoint,25316,6.2,82880.0,1124
+Data Analyst,word,25111,6.1,76650.0,1101
+Data Analyst,azure,21613,5.3,100000.0,732
+Data Analyst,sap,20903,5.1,86400.0,462
+Data Engineer,sql,233132,59.5,126010.0,7155
+Data Engineer,python,224102,57.2,133000.0,7004
+Data Engineer,aws,130205,33.2,135000.0,4406
+Data Engineer,azure,128822,32.9,126500.0,3613
+Data Engineer,spark,106904,27.3,140000.0,3521
+Data Engineer,java,69657,17.8,137500.0,2469
+Data Engineer,databricks,63012,16.1,130000.0,1783
+Data Engineer,snowflake,60379,15.4,135000.0,2473
+Data Engineer,scala,57079,14.6,140000.0,1966
+Data Engineer,kafka,56410,14.4,147500.0,1991
+Data Engineer,hadoop,55392,14.1,140000.0,1951
+Data Engineer,airflow,54096,13.8,145000.0,1618
+Data Engineer,gcp,47790,12.2,135000.0,1180
+Data Engineer,nosql,42371,10.8,135000.0,1641
+Data Engineer,power bi,39874,10.2,120000.0,1136
+Data Engineer,redshift,38486,9.8,137500.0,1723
+Data Engineer,git,37619,9.6,126884.0,1090
+Data Engineer,tableau,36383,9.3,122500.0,1384
+Data Engineer,pyspark,35357,9.0,135000.0,917
+Data Engineer,sql server,33293,8.5,120000.0,1175
+Data Engineer,mongodb,32986,8.4,125634.0,904
+Data Engineer,oracle,31681,8.1,125000.0,1148
+Data Engineer,docker,30947,7.9,139000.0,921
+Data Engineer,kubernetes,29803,7.6,145500.0,929
+Data Engineer,bigquery,23990,6.1,135000.0,721
+Data Engineer,r,22888,5.8,125000.0,782
+Data Engineer,flow,22453,5.7,130000.0,945
+Data Engineer,postgresql,21606,5.5,126750.0,710
+Data Engineer,terraform,21683,5.5,145000.0,688
+Data Engineer,mysql,20992,5.4,136500.0,873
+Data Engineer,linux,19775,5.0,128046.0,665
+Data Scientist,python,208130,62.9,130000.0,9081
+Data Scientist,sql,144332,43.6,130000.0,6831
+Data Scientist,r,102961,31.1,126558.0,5197
+Data Scientist,tableau,52004,15.7,125000.0,2624
+Data Scientist,aws,51472,15.6,130025.0,2306
+Data Scientist,sas,49306,14.9,120124.0,2526
+Data Scientist,azure,43119,13.0,130000.0,1582
+Data Scientist,spark,43170,13.0,135510.0,1904
+Data Scientist,tensorflow,37255,11.3,136000.0,1505
+Data Scientist,excel,31243,9.4,110000.0,1280
+Data Scientist,power bi,30651,9.3,115000.0,1095
+Data Scientist,pytorch,30202,9.1,142000.0,1226
+Data Scientist,java,28003,8.5,125000.0,1241
+Data Scientist,pandas,27206,8.2,135000.0,949
+Data Scientist,hadoop,25559,7.7,130000.0,1062
+Data Scientist,scikit-learn,23660,7.1,137500.0,851
+Data Scientist,git,21459,6.5,125000.0,708
+Data Scientist,numpy,19582,5.9,138625.0,696
+Data Scientist,scala,17821,5.4,139375.0,832
+Data Scientist,gcp,17852,5.4,127275.0,681
+Data Scientist,databricks,17624,5.3,130000.0,744
+Machine Learning Engineer,python,26419,66.7,145000.0,937
+Machine Learning Engineer,pytorch,12596,31.8,155000.0,469
+Machine Learning Engineer,tensorflow,12121,30.6,155000.0,444
+Machine Learning Engineer,aws,11508,29.0,140500.0,442
+Machine Learning Engineer,sql,9125,23.0,141000.0,314
+Machine Learning Engineer,azure,8698,21.9,119550.0,275
+Machine Learning Engineer,docker,6890,17.4,135000.0,243
+Machine Learning Engineer,spark,6403,16.2,148000.0,251
+Machine Learning Engineer,kubernetes,6097,15.4,141210.0,216
+Machine Learning Engineer,scikit-learn,5943,15.0,150000.0,186
+Machine Learning Engineer,java,5509,13.9,155500.0,213
+Machine Learning Engineer,gcp,5099,12.9,141750.0,166
+Machine Learning Engineer,r,4133,10.4,125000.0,142
+Machine Learning Engineer,pandas,4067,10.3,150000.0,157
+Machine Learning Engineer,git,4049,10.2,126200.0,115
+Machine Learning Engineer,keras,3412,8.6,155000.0,130
+Machine Learning Engineer,numpy,3241,8.2,150000.0,121
+Machine Learning Engineer,airflow,2970,7.5,130500.0,141
+Machine Learning Engineer,databricks,2877,7.3,125775.0,122
+Machine Learning Engineer,c++,2763,7.0,150000.0,130
+Machine Learning Engineer,hadoop,2651,6.7,140000.0,89
+Machine Learning Engineer,scala,2499,6.3,158000.0,96
+Machine Learning Engineer,go,2290,5.8,153900.0,107
+Machine Learning Engineer,terraform,2123,5.4,90000.0,67
+Machine Learning Engineer,kafka,2072,5.2,147000.0,84
+Machine Learning Engineer,linux,2070,5.2,126268.0,63
+Senior Data Analyst,sql,34222,57.6,111175.0,1906
+Senior Data Analyst,python,22460,37.8,111917.0,1202
+Senior Data Analyst,tableau,18945,31.9,112025.0,1114
+Senior Data Analyst,excel,15320,25.8,107120.0,749
+Senior Data Analyst,power bi,12709,21.4,111175.0,688
+Senior Data Analyst,r,11837,19.9,111175.0,775
+Senior Data Analyst,sas,9264,15.6,111175.0,512
+Senior Data Analyst,azure,4728,8.0,100000.0,215
+Senior Data Analyst,aws,4545,7.7,109200.0,223
+Senior Data Analyst,looker,4150,7.0,120000.0,278
+Senior Data Analyst,snowflake,4181,7.0,112500.0,275
+Senior Data Analyst,powerpoint,3972,6.7,108416.0,226
+Senior Data Analyst,oracle,3393,5.7,110538.0,186
+Senior Data Analyst,sql server,3173,5.3,100000.0,211
+Senior Data Analyst,word,3097,5.2,100616.0,136
+Senior Data Engineer,python,58438,64.0,147500.0,2418
+Senior Data Engineer,sql,58046,63.6,147500.0,2306
+Senior Data Engineer,aws,38882,42.6,150000.0,1713
+Senior Data Engineer,azure,34320,37.6,147500.0,1290
+Senior Data Engineer,spark,31637,34.7,150000.0,1414
+Senior Data Engineer,java,19939,21.8,155000.0,1027
+Senior Data Engineer,snowflake,19611,21.5,155000.0,1126
+Senior Data Engineer,kafka,18835,20.6,160000.0,950
+Senior Data Engineer,databricks,17881,19.6,145000.0,665
+Senior Data Engineer,scala,17426,19.1,160000.0,817
+Senior Data Engineer,airflow,17102,18.7,148000.0,686
+Senior Data Engineer,hadoop,14980,16.4,162500.0,776
+Senior Data Engineer,redshift,13548,14.8,158750.0,762
+Senior Data Engineer,nosql,13358,14.6,155000.0,707
+Senior Data Engineer,gcp,13068,14.3,147500.0,531
+Senior Data Engineer,kubernetes,9394,10.3,150000.0,329
+Senior Data Engineer,tableau,9099,10.0,140000.0,400
+Senior Data Engineer,pyspark,8935,9.8,140000.0,285
+Senior Data Engineer,git,8928,9.8,147500.0,294
+Senior Data Engineer,docker,8857,9.7,147500.0,276
+Senior Data Engineer,power bi,8787,9.6,138500.0,263
+Senior Data Engineer,mongodb,8586,9.4,147500.0,238
+Senior Data Engineer,sql server,7947,8.7,132500.0,310
+Senior Data Engineer,oracle,7800,8.5,139500.0,292
+Senior Data Engineer,terraform,7306,8.0,148000.0,250
+Senior Data Engineer,mysql,7185,7.9,170000.0,429
+Senior Data Engineer,bigquery,6812,7.5,162225.0,373
+Senior Data Engineer,shell,6140,6.7,170672.0,390
+Senior Data Engineer,postgresql,5867,6.4,147500.0,210
+Senior Data Engineer,go,5346,5.9,147500.0,312
+Senior Data Engineer,flow,5328,5.8,147500.0,229
+Senior Data Engineer,cassandra,4831,5.3,173465.0,315
+Senior Data Engineer,github,4696,5.1,147500.0,246
+Senior Data Engineer,jenkins,4586,5.0,147500.0,194
+Senior Data Engineer,linux,4558,5.0,147500.0,113
+Senior Data Scientist,python,47790,67.4,156000.0,2454
+Senior Data Scientist,sql,34838,49.2,156500.0,1984
+Senior Data Scientist,r,22062,31.1,155000.0,1345
+Senior Data Scientist,aws,14845,20.9,155000.0,714
+Senior Data Scientist,azure,11896,16.8,149618.0,435
+Senior Data Scientist,spark,11376,16.1,156500.0,615
+Senior Data Scientist,tableau,10632,15.0,154000.0,716
+Senior Data Scientist,sas,10590,14.9,135145.0,526
+Senior Data Scientist,tensorflow,9777,13.8,160000.0,544
+Senior Data Scientist,pytorch,8879,12.5,160001.0,471
+Senior Data Scientist,pandas,6579,9.3,157500.0,269
+Senior Data Scientist,scikit-learn,6325,8.9,157500.0,255
+Senior Data Scientist,hadoop,5944,8.4,145500.0,316
+Senior Data Scientist,excel,5531,7.8,159567.0,340
+Senior Data Scientist,gcp,5381,7.6,150000.0,232
+Senior Data Scientist,java,5347,7.5,141250.0,266
+Senior Data Scientist,power bi,5307,7.5,152500.0,305
+Senior Data Scientist,git,5081,7.2,151782.0,231
+Senior Data Scientist,databricks,4853,6.8,152500.0,228
+Senior Data Scientist,scala,4776,6.7,150000.0,320
+Senior Data Scientist,numpy,4499,6.3,156099.0,186
+Senior Data Scientist,snowflake,3975,5.6,157500.0,324
+Senior Data Scientist,docker,3836,5.4,147265.0,156
+Senior Data Scientist,go,3614,5.1,157500.0,245
+Software Engineer,python,31525,34.2,134000.0,662
+Software Engineer,sql,24951,27.0,125000.0,512
+Software Engineer,aws,21122,22.9,160000.0,574
+Software Engineer,java,19677,21.3,142000.0,384
+Software Engineer,azure,15035,16.3,145000.0,298
+Software Engineer,kubernetes,12737,13.8,184000.0,301
+Software Engineer,docker,11795,12.8,147500.0,290
+Software Engineer,linux,9701,10.5,150000.0,107
+Software Engineer,javascript,9522,10.3,115000.0,145
+Software Engineer,git,8839,9.6,123785.0,136
+Software Engineer,go,7503,8.1,172000.0,237
+Software Engineer,spark,7410,8.0,151500.0,267
+Software Engineer,mongodb,7270,7.9,140000.0,226
+Software Engineer,kafka,7210,7.8,150000.0,169
+Software Engineer,react,7013,7.6,149500.0,111
+Software Engineer,gcp,6848,7.4,190000.0,225
+Software Engineer,c++,6440,7.0,174400.0,183
+Software Engineer,"c#",6212,6.7,127500.0,107
+Software Engineer,terraform,6138,6.7,145000.0,97
+Software Engineer,oracle,5632,6.1,109525.0,94
+Software Engineer,jenkins,5408,5.9,185000.0,144
+Software Engineer,nosql,5330,5.8,138150.0,96
+Software Engineer,typescript,5127,5.6,147500.0,116
+Software Engineer,excel,5185,5.6,99150.0,106
+Software Engineer,postgresql,5017,5.4,182750.0,130
+Software Engineer,mysql,4815,5.2,186000.0,112
+Software Engineer,windows,4582,5.0,98750.0,32

@@ -4,7 +4,7 @@ Question 02: Which skills are in demand for each data role?
 
 APPROACH: Count total postings per role (total_postings_per_role CTE)
           Join tables using their primary key (skills_demand CTE)
-          Count postings per skills per role
+          Count postings per skills, per role
           Rank skills within each role (RANK and PARTITION BY)
           Get the top 10 skills for each role (percentages)
 */
