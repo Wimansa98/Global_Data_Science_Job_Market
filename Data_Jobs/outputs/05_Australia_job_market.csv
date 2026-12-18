@@ -1,0 +1,21 @@
+job_market,job_title_short,postings,market_total,role_perc
+Australia,Business Analyst,1366,21440,6.4
+Global (except Australia),Business Analyst,99801,1594490,6.3
+Australia,Cloud Engineer,968,21440,4.5
+Global (except Australia),Cloud Engineer,28742,1594490,1.8
+Australia,Data Analyst,2659,21440,12.4
+Global (except Australia),Data Analyst,405981,1594490,25.5
+Australia,Data Engineer,7655,21440,35.7
+Global (except Australia),Data Engineer,384302,1594490,24.1
+Australia,Data Scientist,2195,21440,10.2
+Global (except Australia),Data Scientist,328807,1594490,20.6
+Australia,Machine Learning Engineer,671,21440,3.1
+Global (except Australia),Machine Learning Engineer,38957,1594490,2.4
+Australia,Senior Data Analyst,482,21440,2.2
+Global (except Australia),Senior Data Analyst,58901,1594490,3.7
+Australia,Senior Data Engineer,2318,21440,10.8
+Global (except Australia),Senior Data Engineer,88977,1594490,5.6
+Australia,Senior Data Scientist,634,21440,3.0
+Global (except Australia),Senior Data Scientist,70243,1594490,4.4
+Australia,Software Engineer,2492,21440,11.6
+Global (except Australia),Software Engineer,89779,1594490,5.6

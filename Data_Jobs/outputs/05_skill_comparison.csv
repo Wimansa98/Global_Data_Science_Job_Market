@@ -1,0 +1,201 @@
+job_market,job_title_short,skills,skill_postings,role_postings,skill_prec,skill_rank
+Australia,Business Analyst,sql,399,1366,29.2,1
+Australia,Business Analyst,excel,386,1366,28.3,2
+Australia,Business Analyst,power bi,289,1366,21.2,3
+Australia,Business Analyst,tableau,196,1366,14.3,4
+Australia,Business Analyst,python,184,1366,13.5,5
+Australia,Business Analyst,azure,102,1366,7.5,6
+Australia,Business Analyst,aws,98,1366,7.2,7
+Australia,Business Analyst,r,77,1366,5.6,8
+Australia,Business Analyst,word,71,1366,5.2,9
+Australia,Business Analyst,sap,68,1366,5.0,10
+Global (except Australia),Business Analyst,sql,34242,99801,34.3,1
+Global (except Australia),Business Analyst,excel,32084,99801,32.1,2
+Global (except Australia),Business Analyst,power bi,18884,99801,18.9,3
+Global (except Australia),Business Analyst,tableau,18675,99801,18.7,4
+Global (except Australia),Business Analyst,python,16899,99801,16.9,5
+Global (except Australia),Business Analyst,powerpoint,8400,99801,8.4,6
+Global (except Australia),Business Analyst,r,7856,99801,7.9,7
+Global (except Australia),Business Analyst,word,6654,99801,6.7,8
+Global (except Australia),Business Analyst,sas,6626,99801,6.6,9
+Global (except Australia),Business Analyst,sap,6507,99801,6.5,10
+Australia,Cloud Engineer,azure,248,968,25.6,1
+Australia,Cloud Engineer,aws,240,968,24.8,2
+Australia,Cloud Engineer,python,209,968,21.6,3
+Australia,Cloud Engineer,sql,169,968,17.5,4
+Australia,Cloud Engineer,terraform,108,968,11.2,5
+Australia,Cloud Engineer,kubernetes,105,968,10.8,6
+Australia,Cloud Engineer,linux,94,968,9.7,7
+Australia,Cloud Engineer,gcp,90,968,9.3,8
+Australia,Cloud Engineer,windows,84,968,8.7,9
+Australia,Cloud Engineer,java,80,968,8.3,10
+Global (except Australia),Cloud Engineer,python,6843,28742,23.8,1
+Global (except Australia),Cloud Engineer,aws,6493,28742,22.6,2
+Global (except Australia),Cloud Engineer,azure,6354,28742,22.1,3
+Global (except Australia),Cloud Engineer,sql,4999,28742,17.4,4
+Global (except Australia),Cloud Engineer,terraform,3257,28742,11.3,5
+Global (except Australia),Cloud Engineer,kubernetes,3207,28742,11.2,6
+Global (except Australia),Cloud Engineer,linux,2937,28742,10.2,7
+Global (except Australia),Cloud Engineer,java,2517,28742,8.8,8
+Global (except Australia),Cloud Engineer,gcp,2445,28742,8.5,9
+Global (except Australia),Cloud Engineer,docker,2158,28742,7.5,10
+Australia,Data Analyst,sql,1162,2659,43.7,1
+Australia,Data Analyst,python,705,2659,26.5,2
+Australia,Data Analyst,power bi,664,2659,25.0,3
+Australia,Data Analyst,excel,583,2659,21.9,4
+Australia,Data Analyst,tableau,533,2659,20.0,5
+Australia,Data Analyst,r,444,2659,16.7,6
+Australia,Data Analyst,sas,380,2659,14.3,7
+Australia,Data Analyst,go,232,2659,8.7,8
+Australia,Data Analyst,azure,205,2659,7.7,9
+Australia,Data Analyst,aws,158,2659,5.9,10
+Global (except Australia),Data Analyst,sql,179207,405981,44.1,1
+Global (except Australia),Data Analyst,excel,131239,405981,32.3,2
+Global (except Australia),Data Analyst,python,115377,405981,28.4,3
+Global (except Australia),Data Analyst,tableau,90055,405981,22.2,4
+Global (except Australia),Data Analyst,power bi,83689,405981,20.6,5
+Global (except Australia),Data Analyst,r,57941,405981,14.3,6
+Global (except Australia),Data Analyst,sas,50362,405981,12.4,7
+Global (except Australia),Data Analyst,powerpoint,25245,405981,6.2,8
+Global (except Australia),Data Analyst,word,25006,405981,6.2,9
+Global (except Australia),Data Analyst,azure,21408,405981,5.3,10
+Australia,Data Engineer,sql,4426,7655,57.8,1
+Australia,Data Engineer,python,3786,7655,49.5,2
+Australia,Data Engineer,azure,2986,7655,39.0,3
+Australia,Data Engineer,aws,2746,7655,35.9,4
+Australia,Data Engineer,spark,1742,7655,22.8,5
+Australia,Data Engineer,databricks,1504,7655,19.6,6
+Australia,Data Engineer,snowflake,1114,7655,14.6,7
+Australia,Data Engineer,java,1078,7655,14.1,8
+Australia,Data Engineer,scala,904,7655,11.8,9
+Australia,Data Engineer,power bi,885,7655,11.6,10
+Global (except Australia),Data Engineer,sql,228706,384302,59.5,1
+Global (except Australia),Data Engineer,python,220316,384302,57.3,2
+Global (except Australia),Data Engineer,aws,127459,384302,33.2,3
+Global (except Australia),Data Engineer,azure,125836,384302,32.7,4
+Global (except Australia),Data Engineer,spark,105162,384302,27.4,5
+Global (except Australia),Data Engineer,java,68579,384302,17.8,6
+Global (except Australia),Data Engineer,databricks,61508,384302,16.0,7
+Global (except Australia),Data Engineer,snowflake,59265,384302,15.4,8
+Global (except Australia),Data Engineer,scala,56175,384302,14.6,9
+Global (except Australia),Data Engineer,kafka,55577,384302,14.5,10
+Australia,Data Scientist,python,1079,2195,49.2,1
+Australia,Data Scientist,sql,965,2195,44.0,2
+Australia,Data Scientist,r,476,2195,21.7,3
+Australia,Data Scientist,aws,428,2195,19.5,4
+Australia,Data Scientist,azure,331,2195,15.1,5
+Australia,Data Scientist,tableau,271,2195,12.3,6
+Australia,Data Scientist,power bi,219,2195,10.0,7
+Australia,Data Scientist,sas,204,2195,9.3,8
+Australia,Data Scientist,snowflake,174,2195,7.9,9
+Australia,Data Scientist,spark,172,2195,7.8,10
+Global (except Australia),Data Scientist,python,207051,328807,63.0,1
+Global (except Australia),Data Scientist,sql,143367,328807,43.6,2
+Global (except Australia),Data Scientist,r,102485,328807,31.2,3
+Global (except Australia),Data Scientist,tableau,51733,328807,15.7,4
+Global (except Australia),Data Scientist,aws,51044,328807,15.5,5
+Global (except Australia),Data Scientist,sas,49102,328807,14.9,6
+Global (except Australia),Data Scientist,spark,42998,328807,13.1,7
+Global (except Australia),Data Scientist,azure,42788,328807,13.0,8
+Global (except Australia),Data Scientist,tensorflow,37167,328807,11.3,9
+Global (except Australia),Data Scientist,excel,31085,328807,9.5,10
+Australia,Machine Learning Engineer,python,454,671,67.7,1
+Australia,Machine Learning Engineer,sql,188,671,28.0,2
+Australia,Machine Learning Engineer,aws,172,671,25.6,3
+Australia,Machine Learning Engineer,pytorch,149,671,22.2,4
+Australia,Machine Learning Engineer,java,118,671,17.6,5
+Australia,Machine Learning Engineer,tensorflow,118,671,17.6,5
+Australia,Machine Learning Engineer,kubernetes,104,671,15.5,7
+Australia,Machine Learning Engineer,docker,103,671,15.4,8
+Australia,Machine Learning Engineer,azure,102,671,15.2,9
+Australia,Machine Learning Engineer,gcp,100,671,14.9,10
+Global (except Australia),Machine Learning Engineer,python,25965,38957,66.7,1
+Global (except Australia),Machine Learning Engineer,pytorch,12447,38957,32.0,2
+Global (except Australia),Machine Learning Engineer,tensorflow,12003,38957,30.8,3
+Global (except Australia),Machine Learning Engineer,aws,11336,38957,29.1,4
+Global (except Australia),Machine Learning Engineer,sql,8937,38957,22.9,5
+Global (except Australia),Machine Learning Engineer,azure,8596,38957,22.1,6
+Global (except Australia),Machine Learning Engineer,docker,6787,38957,17.4,7
+Global (except Australia),Machine Learning Engineer,spark,6323,38957,16.2,8
+Global (except Australia),Machine Learning Engineer,kubernetes,5993,38957,15.4,9
+Global (except Australia),Machine Learning Engineer,scikit-learn,5870,38957,15.1,10
+Australia,Senior Data Analyst,sql,261,482,54.1,1
+Australia,Senior Data Analyst,python,162,482,33.6,2
+Australia,Senior Data Analyst,tableau,123,482,25.5,3
+Australia,Senior Data Analyst,power bi,102,482,21.2,4
+Australia,Senior Data Analyst,r,89,482,18.5,5
+Australia,Senior Data Analyst,excel,87,482,18.0,6
+Australia,Senior Data Analyst,go,53,482,11.0,7
+Australia,Senior Data Analyst,sas,46,482,9.5,8
+Australia,Senior Data Analyst,azure,42,482,8.7,9
+Australia,Senior Data Analyst,snowflake,36,482,7.5,10
+Global (except Australia),Senior Data Analyst,sql,33961,58901,57.7,1
+Global (except Australia),Senior Data Analyst,python,22298,58901,37.9,2
+Global (except Australia),Senior Data Analyst,tableau,18822,58901,32.0,3
+Global (except Australia),Senior Data Analyst,excel,15233,58901,25.9,4
+Global (except Australia),Senior Data Analyst,power bi,12607,58901,21.4,5
+Global (except Australia),Senior Data Analyst,r,11748,58901,19.9,6
+Global (except Australia),Senior Data Analyst,sas,9218,58901,15.6,7
+Global (except Australia),Senior Data Analyst,azure,4686,58901,8.0,8
+Global (except Australia),Senior Data Analyst,aws,4511,58901,7.7,9
+Global (except Australia),Senior Data Analyst,snowflake,4145,58901,7.0,10
+Australia,Senior Data Engineer,sql,1424,2318,61.4,1
+Australia,Senior Data Engineer,python,1350,2318,58.2,2
+Australia,Senior Data Engineer,aws,1038,2318,44.8,3
+Australia,Senior Data Engineer,azure,869,2318,37.5,4
+Australia,Senior Data Engineer,spark,635,2318,27.4,5
+Australia,Senior Data Engineer,databricks,531,2318,22.9,6
+Australia,Senior Data Engineer,snowflake,461,2318,19.9,7
+Australia,Senior Data Engineer,java,372,2318,16.0,8
+Australia,Senior Data Engineer,gcp,350,2318,15.1,9
+Australia,Senior Data Engineer,airflow,342,2318,14.8,10
+Global (except Australia),Senior Data Engineer,python,57088,88977,64.2,1
+Global (except Australia),Senior Data Engineer,sql,56622,88977,63.6,2
+Global (except Australia),Senior Data Engineer,aws,37844,88977,42.5,3
+Global (except Australia),Senior Data Engineer,azure,33451,88977,37.6,4
+Global (except Australia),Senior Data Engineer,spark,31002,88977,34.8,5
+Global (except Australia),Senior Data Engineer,java,19567,88977,22.0,6
+Global (except Australia),Senior Data Engineer,snowflake,19150,88977,21.5,7
+Global (except Australia),Senior Data Engineer,kafka,18520,88977,20.8,8
+Global (except Australia),Senior Data Engineer,databricks,17350,88977,19.5,9
+Global (except Australia),Senior Data Engineer,scala,17093,88977,19.2,10
+Australia,Senior Data Scientist,sql,348,634,54.9,1
+Australia,Senior Data Scientist,python,322,634,50.8,2
+Australia,Senior Data Scientist,r,209,634,33.0,3
+Australia,Senior Data Scientist,azure,191,634,30.1,4
+Australia,Senior Data Scientist,tableau,159,634,25.1,5
+Australia,Senior Data Scientist,aws,119,634,18.8,6
+Australia,Senior Data Scientist,tensorflow,98,634,15.5,7
+Australia,Senior Data Scientist,power bi,77,634,12.1,8
+Australia,Senior Data Scientist,oracle,70,634,11.0,9
+Australia,Senior Data Scientist,javascript,68,634,10.7,10
+Global (except Australia),Senior Data Scientist,python,47468,70243,67.6,1
+Global (except Australia),Senior Data Scientist,sql,34490,70243,49.1,2
+Global (except Australia),Senior Data Scientist,r,21853,70243,31.1,3
+Global (except Australia),Senior Data Scientist,aws,14726,70243,21.0,4
+Global (except Australia),Senior Data Scientist,azure,11705,70243,16.7,5
+Global (except Australia),Senior Data Scientist,spark,11314,70243,16.1,6
+Global (except Australia),Senior Data Scientist,sas,10548,70243,15.0,7
+Global (except Australia),Senior Data Scientist,tableau,10473,70243,14.9,8
+Global (except Australia),Senior Data Scientist,tensorflow,9679,70243,13.8,9
+Global (except Australia),Senior Data Scientist,pytorch,8850,70243,12.6,10
+Australia,Software Engineer,aws,805,2492,32.3,1
+Australia,Software Engineer,python,784,2492,31.5,2
+Australia,Software Engineer,azure,561,2492,22.5,3
+Australia,Software Engineer,java,550,2492,22.1,4
+Australia,Software Engineer,sql,530,2492,21.3,5
+Australia,Software Engineer,kubernetes,304,2492,12.2,6
+Australia,Software Engineer,linux,276,2492,11.1,7
+Australia,Software Engineer,docker,256,2492,10.3,8
+Australia,Software Engineer,react,244,2492,9.8,9
+Australia,Software Engineer,javascript,239,2492,9.6,10
+Global (except Australia),Software Engineer,python,30741,89779,34.2,1
+Global (except Australia),Software Engineer,sql,24421,89779,27.2,2
+Global (except Australia),Software Engineer,aws,20317,89779,22.6,3
+Global (except Australia),Software Engineer,java,19127,89779,21.3,4
+Global (except Australia),Software Engineer,azure,14474,89779,16.1,5
+Global (except Australia),Software Engineer,kubernetes,12433,89779,13.8,6
+Global (except Australia),Software Engineer,docker,11539,89779,12.9,7
+Global (except Australia),Software Engineer,linux,9425,89779,10.5,8
+Global (except Australia),Software Engineer,javascript,9283,89779,10.3,9
+Global (except Australia),Software Engineer,git,8631,89779,9.6,10
