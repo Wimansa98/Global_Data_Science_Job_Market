@@ -1,0 +1,1613 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1214.1327                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='2a32418b085809e5f53db847f188ef076da7289bb35ef729ba6a92981f68cca6' _.fcp.WorkbookFingerprinting.true...creator-author-id='2a32418b085809e5f53db847f188ef076da7289bb35ef729ba6a92981f68cca6' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='2a32418b085809e5f53db847f188ef076da7289bb35ef729ba6a92981f68cca6' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='2a32418b085809e5f53db847f188ef076da7289bb35ef729ba6a92981f68cca6' original-version='18.1' source-build='2026.3.3 (20263.26.1214.1327)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelSharedDimensions />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='01_demand_trend' inline='true' name='federated.0eyekab0rt12t71ek2jpu0wmah9i' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='01_demand_trend' name='textscan.1egiamq0ioeyyj12a1v8f14kr7xp'>
+            <connection class='textscan' directory='/Users/wimansarajakaruna/Documents/Uni Notes/SQL/Data_Jobs/outputs' filename='01_demand_trend.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='textscan.1egiamq0ioeyyj12a1v8f14kr7xp' name='01_demand_trend.csv' table='[01_demand_trend#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+              <column datatype='date' name='month' ordinal='0' />
+              <column datatype='string' name='job_title_short' ordinal='1' />
+              <column datatype='integer' name='postings' ordinal='2' />
+              <column datatype='integer' name='prev_month_postings' ordinal='3' />
+              <column datatype='integer' name='monthly_changes' ordinal='4' />
+            </columns>
+          </relation>
+          <relation connection='textscan.1egiamq0ioeyyj12a1v8f14kr7xp' name='02_demand_skills.csv' table='[02_demand_skills#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+              <column datatype='string' name='job_title_short' ordinal='0' />
+              <column datatype='string' name='skills' ordinal='1' />
+              <column datatype='integer' name='demand_counts' ordinal='2' />
+              <column datatype='integer' name='total_postings' ordinal='3' />
+              <column datatype='real' name='skill_percentage' ordinal='4' />
+              <column datatype='integer' name='skills_rank' ordinal='5' />
+            </columns>
+          </relation>
+          <relation connection='textscan.1egiamq0ioeyyj12a1v8f14kr7xp' name='03_highest_paying_skills.csv' table='[03_highest_paying_skills#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+              <column datatype='string' name='job_title_short' ordinal='0' />
+              <column datatype='string' name='skills' ordinal='1' />
+              <column datatype='integer' name='salary_postings' ordinal='2' />
+              <column datatype='real' name='median_salary' ordinal='3' />
+              <column datatype='integer' name='pay_rank' ordinal='4' />
+            </columns>
+          </relation>
+          <relation connection='textscan.1egiamq0ioeyyj12a1v8f14kr7xp' name='04_skills_worth_learning_first.csv' table='[04_skills_worth_learning_first#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+              <column datatype='string' name='job_title_short' ordinal='0' />
+              <column datatype='string' name='skills' ordinal='1' />
+              <column datatype='integer' name='demand' ordinal='2' />
+              <column datatype='real' name='demand_prec' ordinal='3' />
+              <column datatype='real' name='median_salary' ordinal='4' />
+              <column datatype='integer' name='salary_postings' ordinal='5' />
+            </columns>
+          </relation>
+          <relation connection='textscan.1egiamq0ioeyyj12a1v8f14kr7xp' name='05_Australia_job_market.csv' table='[05_Australia_job_market#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+              <column datatype='string' name='job_market' ordinal='0' />
+              <column datatype='string' name='job_title_short' ordinal='1' />
+              <column datatype='integer' name='postings' ordinal='2' />
+              <column datatype='integer' name='market_total' ordinal='3' />
+              <column datatype='real' name='role_perc' ordinal='4' />
+            </columns>
+          </relation>
+        </relation>
+        <cols>
+          <map key='[demand]' value='[04_skills_worth_learning_first.csv].[demand]' />
+          <map key='[demand_counts]' value='[02_demand_skills.csv].[demand_counts]' />
+          <map key='[demand_prec]' value='[04_skills_worth_learning_first.csv].[demand_prec]' />
+          <map key='[job_market]' value='[05_Australia_job_market.csv].[job_market]' />
+          <map key='[job_title_short (02_demand_skills.csv)]' value='[02_demand_skills.csv].[job_title_short]' />
+          <map key='[job_title_short (03_highest_paying_skills.csv)]' value='[03_highest_paying_skills.csv].[job_title_short]' />
+          <map key='[job_title_short (04_skills_worth_learning_first.csv)]' value='[04_skills_worth_learning_first.csv].[job_title_short]' />
+          <map key='[job_title_short (05_Australia_job_market.csv)]' value='[05_Australia_job_market.csv].[job_title_short]' />
+          <map key='[job_title_short]' value='[01_demand_trend.csv].[job_title_short]' />
+          <map key='[market_total]' value='[05_Australia_job_market.csv].[market_total]' />
+          <map key='[median_salary (04_skills_worth_learning_first.csv)]' value='[04_skills_worth_learning_first.csv].[median_salary]' />
+          <map key='[median_salary]' value='[03_highest_paying_skills.csv].[median_salary]' />
+          <map key='[month]' value='[01_demand_trend.csv].[month]' />
+          <map key='[monthly_changes]' value='[01_demand_trend.csv].[monthly_changes]' />
+          <map key='[pay_rank]' value='[03_highest_paying_skills.csv].[pay_rank]' />
+          <map key='[postings (05_Australia_job_market.csv)]' value='[05_Australia_job_market.csv].[postings]' />
+          <map key='[postings]' value='[01_demand_trend.csv].[postings]' />
+          <map key='[prev_month_postings]' value='[01_demand_trend.csv].[prev_month_postings]' />
+          <map key='[role_perc]' value='[05_Australia_job_market.csv].[role_perc]' />
+          <map key='[salary_postings (04_skills_worth_learning_first.csv)]' value='[04_skills_worth_learning_first.csv].[salary_postings]' />
+          <map key='[salary_postings]' value='[03_highest_paying_skills.csv].[salary_postings]' />
+          <map key='[skill_percentage]' value='[02_demand_skills.csv].[skill_percentage]' />
+          <map key='[skills (03_highest_paying_skills.csv)]' value='[03_highest_paying_skills.csv].[skills]' />
+          <map key='[skills (04_skills_worth_learning_first.csv)]' value='[04_skills_worth_learning_first.csv].[skills]' />
+          <map key='[skills]' value='[02_demand_skills.csv].[skills]' />
+          <map key='[skills_rank]' value='[02_demand_skills.csv].[skills_rank]' />
+          <map key='[total_postings]' value='[02_demand_skills.csv].[total_postings]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[01_demand_trend.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[02_demand_skills.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[03_highest_paying_skills.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[04_skills_worth_learning_first.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[05_Australia_job_market.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AU&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[month]</local-name>
+            <parent-name>[01_demand_trend.csv]</parent-name>
+            <remote-alias>month</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>job_title_short</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[job_title_short]</local-name>
+            <parent-name>[01_demand_trend.csv]</parent-name>
+            <remote-alias>job_title_short</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>postings</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[postings]</local-name>
+            <parent-name>[01_demand_trend.csv]</parent-name>
+            <remote-alias>postings</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>prev_month_postings</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[prev_month_postings]</local-name>
+            <parent-name>[01_demand_trend.csv]</parent-name>
+            <remote-alias>prev_month_postings</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monthly_changes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[monthly_changes]</local-name>
+            <parent-name>[01_demand_trend.csv]</parent-name>
+            <remote-alias>monthly_changes</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>job_title_short</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[job_title_short (02_demand_skills.csv)]</local-name>
+            <parent-name>[02_demand_skills.csv]</parent-name>
+            <remote-alias>job_title_short</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>skills</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[skills]</local-name>
+            <parent-name>[02_demand_skills.csv]</parent-name>
+            <remote-alias>skills</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>demand_counts</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[demand_counts]</local-name>
+            <parent-name>[02_demand_skills.csv]</parent-name>
+            <remote-alias>demand_counts</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_postings</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_postings]</local-name>
+            <parent-name>[02_demand_skills.csv]</parent-name>
+            <remote-alias>total_postings</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>skill_percentage</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[skill_percentage]</local-name>
+            <parent-name>[02_demand_skills.csv]</parent-name>
+            <remote-alias>skill_percentage</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>skills_rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[skills_rank]</local-name>
+            <parent-name>[02_demand_skills.csv]</parent-name>
+            <remote-alias>skills_rank</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>job_title_short</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[job_title_short (03_highest_paying_skills.csv)]</local-name>
+            <parent-name>[03_highest_paying_skills.csv]</parent-name>
+            <remote-alias>job_title_short</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>skills</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[skills (03_highest_paying_skills.csv)]</local-name>
+            <parent-name>[03_highest_paying_skills.csv]</parent-name>
+            <remote-alias>skills</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>salary_postings</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[salary_postings]</local-name>
+            <parent-name>[03_highest_paying_skills.csv]</parent-name>
+            <remote-alias>salary_postings</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>median_salary</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[median_salary]</local-name>
+            <parent-name>[03_highest_paying_skills.csv]</parent-name>
+            <remote-alias>median_salary</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pay_rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[pay_rank]</local-name>
+            <parent-name>[03_highest_paying_skills.csv]</parent-name>
+            <remote-alias>pay_rank</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>job_title_short</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[job_title_short (04_skills_worth_learning_first.csv)]</local-name>
+            <parent-name>[04_skills_worth_learning_first.csv]</parent-name>
+            <remote-alias>job_title_short</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>skills</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[skills (04_skills_worth_learning_first.csv)]</local-name>
+            <parent-name>[04_skills_worth_learning_first.csv]</parent-name>
+            <remote-alias>skills</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>demand</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[demand]</local-name>
+            <parent-name>[04_skills_worth_learning_first.csv]</parent-name>
+            <remote-alias>demand</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>demand_prec</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[demand_prec]</local-name>
+            <parent-name>[04_skills_worth_learning_first.csv]</parent-name>
+            <remote-alias>demand_prec</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>median_salary</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[median_salary (04_skills_worth_learning_first.csv)]</local-name>
+            <parent-name>[04_skills_worth_learning_first.csv]</parent-name>
+            <remote-alias>median_salary</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>salary_postings</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[salary_postings (04_skills_worth_learning_first.csv)]</local-name>
+            <parent-name>[04_skills_worth_learning_first.csv]</parent-name>
+            <remote-alias>salary_postings</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>job_market</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[job_market]</local-name>
+            <parent-name>[05_Australia_job_market.csv]</parent-name>
+            <remote-alias>job_market</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>job_title_short</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[job_title_short (05_Australia_job_market.csv)]</local-name>
+            <parent-name>[05_Australia_job_market.csv]</parent-name>
+            <remote-alias>job_title_short</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>postings</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[postings (05_Australia_job_market.csv)]</local-name>
+            <parent-name>[05_Australia_job_market.csv]</parent-name>
+            <remote-alias>postings</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>market_total</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[market_total]</local-name>
+            <parent-name>[05_Australia_job_market.csv]</parent-name>
+            <remote-alias>market_total</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>role_perc</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[role_perc]</local-name>
+            <parent-name>[05_Australia_job_market.csv]</parent-name>
+            <remote-alias>role_perc</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='High_Demand_Skill_Zone' datatype='string' name='[Calculation_6550420966023168]' role='measure' type='nominal'>
+        <calculation class='tableau' formula='IF SUM([demand_prec]) &gt; WINDOW_AVG(SUM([demand_prec]))&#10;    AND SUM([median_salary]) &gt; WINDOW_AVG(SUM([median_salary]))&#10;THEN &quot;Prioritization Skills&quot;&#10;ELSE &quot;Others&quot;&#10;END'>
+          <table-calc ordering-type='Rows' />
+        </calculation>
+      </column>
+      <column caption='01_demand_trend.csv' datatype='table' name='[__tableau_internal_object_id__].[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]' role='measure' type='quantitative' />
+      <column caption='02_demand_skills.csv' datatype='table' name='[__tableau_internal_object_id__].[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]' role='measure' type='quantitative' />
+      <column caption='03_highest_paying_skills.csv' datatype='table' name='[__tableau_internal_object_id__].[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]' role='measure' type='quantitative' />
+      <column caption='04_skills_worth_learning_first.csv' datatype='table' name='[__tableau_internal_object_id__].[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]' role='measure' type='quantitative' />
+      <column caption='05_Australia_job_market.csv' datatype='table' name='[__tableau_internal_object_id__].[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]' role='measure' type='quantitative' />
+      <column caption='Demand' datatype='integer' name='[demand]' role='measure' type='quantitative' />
+      <column caption='Demand Counts' datatype='integer' name='[demand_counts]' role='measure' type='quantitative' />
+      <column caption='Demand Prec' datatype='real' default-format='n#,##0&quot;%&quot;;-#,##0&quot;%&quot;' name='[demand_prec]' role='measure' type='quantitative' />
+      <column caption='Job Market' datatype='string' name='[job_market]' role='dimension' type='nominal' />
+      <column caption='Job Title Short (02 Demand Skills.Csv)' datatype='string' name='[job_title_short (02_demand_skills.csv)]' role='dimension' type='nominal' />
+      <column caption='Job Title' datatype='string' name='[job_title_short (03_highest_paying_skills.csv)]' role='dimension' type='nominal' />
+      <column caption='Job Title Short (04 Skills Worth Learning First.Csv)' datatype='string' name='[job_title_short (04_skills_worth_learning_first.csv)]' role='dimension' type='nominal' />
+      <column caption='job title short (05 Australia job market.csv)' datatype='string' name='[job_title_short (05_Australia_job_market.csv)]' role='dimension' type='nominal' />
+      <column caption='Job Title Short' datatype='string' name='[job_title_short]' role='dimension' type='nominal' />
+      <column caption='Market Total' datatype='integer' name='[market_total]' role='measure' type='quantitative' />
+      <column caption='Median Salary (04 Skills Worth Learning First.Csv)' datatype='real' default-format='c&quot;$&quot;#,##0,K;-&quot;$&quot;#,##0,K' name='[median_salary (04_skills_worth_learning_first.csv)]' role='measure' type='quantitative' />
+      <column caption='Median Salary' datatype='real' default-format='c&quot;$&quot;#,##0,K;-&quot;$&quot;#,##0,K' name='[median_salary]' role='measure' type='quantitative' />
+      <column caption='Month' datatype='date' name='[month]' role='dimension' type='ordinal' />
+      <column caption='Monthly Changes' datatype='integer' name='[monthly_changes]' role='measure' type='quantitative' />
+      <column caption='Pay Rank' datatype='integer' name='[pay_rank]' role='measure' type='quantitative' />
+      <column caption='postings (05 Australia job market.csv)' datatype='integer' name='[postings (05_Australia_job_market.csv)]' role='measure' type='quantitative' />
+      <column caption='Postings' datatype='integer' name='[postings]' role='measure' type='quantitative' />
+      <column caption='Prev Month Postings' datatype='integer' name='[prev_month_postings]' role='measure' type='quantitative' />
+      <column caption='Role Perc' datatype='real' name='[role_perc]' role='measure' type='quantitative' />
+      <column caption='Salary Postings (04 Skills Worth Learning First.Csv)' datatype='integer' name='[salary_postings (04_skills_worth_learning_first.csv)]' role='measure' type='quantitative' />
+      <column caption='Salary Postings' datatype='integer' name='[salary_postings]' role='measure' type='quantitative' />
+      <column caption='Skill Percentage' datatype='real' default-format='n#,##0.0&quot;%&quot;;-#,##0.0&quot;%&quot;' name='[skill_percentage]' role='measure' type='quantitative' />
+      <column caption='Skills (03 Highest Paying Skills.Csv)' datatype='string' name='[skills (03_highest_paying_skills.csv)]' role='dimension' type='nominal' />
+      <column caption='Skills (04 Skills Worth Learning First.Csv)' datatype='string' name='[skills (04_skills_worth_learning_first.csv)]' role='dimension' type='nominal' />
+      <column caption='Skills' datatype='string' name='[skills]' role='dimension' type='nominal' />
+      <column caption='Skills Rank' datatype='integer' name='[skills_rank]' role='measure' type='quantitative' />
+      <column caption='Total Postings' datatype='integer' name='[total_postings]' role='measure' type='quantitative' />
+      <column-instance column='[job_title_short]' derivation='None' name='[none:job_title_short:nk]' pivot='key' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/tableau-temp/#TableauTemp_0z6vrrg17x006l15bg9kg1oam4db.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/23/2026 11:11:51 AM' username='tableau_internal_user'>
+          <relation type='collection'>
+            <relation name='01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD' table='[Extract].[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]' type='table' />
+            <relation name='02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8' table='[Extract].[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]' type='table' />
+            <relation name='03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5' table='[Extract].[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]' type='table' />
+            <relation name='04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6' table='[Extract].[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]' type='table' />
+            <relation name='05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC' table='[Extract].[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]' type='table' />
+          </relation>
+          <cols>
+            <map key='[demand]' value='[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6].[demand]' />
+            <map key='[demand_counts]' value='[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8].[demand_counts]' />
+            <map key='[demand_prec]' value='[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6].[demand_prec]' />
+            <map key='[job_market]' value='[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC].[job_market]' />
+            <map key='[job_title_short (02_demand_skills.csv)]' value='[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8].[job_title_short]' />
+            <map key='[job_title_short (03_highest_paying_skills.csv)]' value='[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5].[job_title_short]' />
+            <map key='[job_title_short (04_skills_worth_learning_first.csv)]' value='[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6].[job_title_short]' />
+            <map key='[job_title_short (05_Australia_job_market.csv)]' value='[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC].[job_title_short]' />
+            <map key='[job_title_short]' value='[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD].[job_title_short]' />
+            <map key='[market_total]' value='[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC].[market_total]' />
+            <map key='[median_salary (04_skills_worth_learning_first.csv)]' value='[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6].[median_salary]' />
+            <map key='[median_salary]' value='[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5].[median_salary]' />
+            <map key='[month]' value='[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD].[month]' />
+            <map key='[monthly_changes]' value='[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD].[monthly_changes]' />
+            <map key='[pay_rank]' value='[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5].[pay_rank]' />
+            <map key='[postings (05_Australia_job_market.csv)]' value='[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC].[postings]' />
+            <map key='[postings]' value='[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD].[postings]' />
+            <map key='[prev_month_postings]' value='[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD].[prev_month_postings]' />
+            <map key='[role_perc]' value='[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC].[role_perc]' />
+            <map key='[salary_postings (04_skills_worth_learning_first.csv)]' value='[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6].[salary_postings]' />
+            <map key='[salary_postings]' value='[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5].[salary_postings]' />
+            <map key='[skill_percentage]' value='[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8].[skill_percentage]' />
+            <map key='[skills (03_highest_paying_skills.csv)]' value='[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5].[skills]' />
+            <map key='[skills (04_skills_worth_learning_first.csv)]' value='[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6].[skills]' />
+            <map key='[skills]' value='[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8].[skills]' />
+            <map key='[skills_rank]' value='[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8].[skills_rank]' />
+            <map key='[total_postings]' value='[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8].[total_postings]' />
+          </cols>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>month</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[month]</local-name>
+              <parent-name>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</parent-name>
+              <remote-alias>month</remote-alias>
+              <ordinal>0</ordinal>
+              <family>01_demand_trend.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>30</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>job_title_short</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[job_title_short]</local-name>
+              <parent-name>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</parent-name>
+              <remote-alias>job_title_short</remote-alias>
+              <ordinal>1</ordinal>
+              <family>01_demand_trend.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>postings</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[postings]</local-name>
+              <parent-name>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</parent-name>
+              <remote-alias>postings</remote-alias>
+              <ordinal>2</ordinal>
+              <family>01_demand_trend.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>294</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>prev_month_postings</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[prev_month_postings]</local-name>
+              <parent-name>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</parent-name>
+              <remote-alias>prev_month_postings</remote-alias>
+              <ordinal>3</ordinal>
+              <family>01_demand_trend.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>286</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>monthly_changes</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[monthly_changes]</local-name>
+              <parent-name>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</parent-name>
+              <remote-alias>monthly_changes</remote-alias>
+              <ordinal>4</ordinal>
+              <family>01_demand_trend.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>273</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>job_title_short</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[job_title_short (02_demand_skills.csv)]</local-name>
+              <parent-name>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</parent-name>
+              <remote-alias>job_title_short</remote-alias>
+              <ordinal>5</ordinal>
+              <family>02_demand_skills.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>skills</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[skills]</local-name>
+              <parent-name>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</parent-name>
+              <remote-alias>skills</remote-alias>
+              <ordinal>6</ordinal>
+              <family>02_demand_skills.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>28</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>demand_counts</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[demand_counts]</local-name>
+              <parent-name>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</parent-name>
+              <remote-alias>demand_counts</remote-alias>
+              <ordinal>7</ordinal>
+              <family>02_demand_skills.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>100</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_postings</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_postings]</local-name>
+              <parent-name>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</parent-name>
+              <remote-alias>total_postings</remote-alias>
+              <ordinal>8</ordinal>
+              <family>02_demand_skills.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>skill_percentage</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[skill_percentage]</local-name>
+              <parent-name>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</parent-name>
+              <remote-alias>skill_percentage</remote-alias>
+              <ordinal>9</ordinal>
+              <family>02_demand_skills.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>86</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>skills_rank</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[skills_rank]</local-name>
+              <parent-name>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</parent-name>
+              <remote-alias>skills_rank</remote-alias>
+              <ordinal>10</ordinal>
+              <family>02_demand_skills.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>job_title_short</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[job_title_short (03_highest_paying_skills.csv)]</local-name>
+              <parent-name>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</parent-name>
+              <remote-alias>job_title_short</remote-alias>
+              <ordinal>11</ordinal>
+              <family>03_highest_paying_skills.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>skills</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[skills (03_highest_paying_skills.csv)]</local-name>
+              <parent-name>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</parent-name>
+              <remote-alias>skills</remote-alias>
+              <ordinal>12</ordinal>
+              <family>03_highest_paying_skills.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>76</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>salary_postings</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[salary_postings]</local-name>
+              <parent-name>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</parent-name>
+              <remote-alias>salary_postings</remote-alias>
+              <ordinal>13</ordinal>
+              <family>03_highest_paying_skills.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>74</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>median_salary</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[median_salary]</local-name>
+              <parent-name>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</parent-name>
+              <remote-alias>median_salary</remote-alias>
+              <ordinal>14</ordinal>
+              <family>03_highest_paying_skills.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>65</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>pay_rank</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[pay_rank]</local-name>
+              <parent-name>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</parent-name>
+              <remote-alias>pay_rank</remote-alias>
+              <ordinal>15</ordinal>
+              <family>03_highest_paying_skills.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>job_title_short</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[job_title_short (04_skills_worth_learning_first.csv)]</local-name>
+              <parent-name>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</parent-name>
+              <remote-alias>job_title_short</remote-alias>
+              <ordinal>16</ordinal>
+              <family>04_skills_worth_learning_first.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>skills</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[skills (04_skills_worth_learning_first.csv)]</local-name>
+              <parent-name>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</parent-name>
+              <remote-alias>skills</remote-alias>
+              <ordinal>17</ordinal>
+              <family>04_skills_worth_learning_first.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>54</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>demand</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[demand]</local-name>
+              <parent-name>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</parent-name>
+              <remote-alias>demand</remote-alias>
+              <ordinal>18</ordinal>
+              <family>04_skills_worth_learning_first.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>206</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>demand_prec</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[demand_prec]</local-name>
+              <parent-name>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</parent-name>
+              <remote-alias>demand_prec</remote-alias>
+              <ordinal>19</ordinal>
+              <family>04_skills_worth_learning_first.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>122</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>median_salary</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[median_salary (04_skills_worth_learning_first.csv)]</local-name>
+              <parent-name>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</parent-name>
+              <remote-alias>median_salary</remote-alias>
+              <ordinal>20</ordinal>
+              <family>04_skills_worth_learning_first.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>113</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>salary_postings</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[salary_postings (04_skills_worth_learning_first.csv)]</local-name>
+              <parent-name>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</parent-name>
+              <remote-alias>salary_postings</remote-alias>
+              <ordinal>21</ordinal>
+              <family>04_skills_worth_learning_first.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>189</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>job_market</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[job_market]</local-name>
+              <parent-name>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</parent-name>
+              <remote-alias>job_market</remote-alias>
+              <ordinal>22</ordinal>
+              <family>05_Australia_job_market.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>job_title_short</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[job_title_short (05_Australia_job_market.csv)]</local-name>
+              <parent-name>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</parent-name>
+              <remote-alias>job_title_short</remote-alias>
+              <ordinal>23</ordinal>
+              <family>05_Australia_job_market.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>postings</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[postings (05_Australia_job_market.csv)]</local-name>
+              <parent-name>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</parent-name>
+              <remote-alias>postings</remote-alias>
+              <ordinal>24</ordinal>
+              <family>05_Australia_job_market.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>market_total</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[market_total]</local-name>
+              <parent-name>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</parent-name>
+              <remote-alias>market_total</remote-alias>
+              <ordinal>25</ordinal>
+              <family>05_Australia_job_market.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>role_perc</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[role_perc]</local-name>
+              <parent-name>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</parent-name>
+              <remote-alias>role_perc</remote-alias>
+              <ordinal>26</ordinal>
+              <family>05_Australia_job_market.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:job_title_short:nk]' type='palette'>
+            <map to='#116985'>
+              <bucket>&quot;Data Scientist&quot;</bucket>
+            </map>
+            <map to='#51d2bb'>
+              <bucket>&quot;Data Analyst&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Data Engineer&quot;</bucket>
+            </map>
+            <map to='#9c755f'>
+              <bucket>&quot;Senior Data Scientist&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Senior Data Analyst&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Software Engineer&quot;</bucket>
+            </map>
+            <map to='#c7f296'>
+              <bucket>&quot;Business Analyst&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;Machine Learning Engineer&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Cloud Engineer&quot;</bucket>
+            </map>
+            <map to='#ff9da7'>
+              <bucket>&quot;Senior Data Engineer&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Australia&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='01_demand_trend.csv' id='01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD'>
+            <properties context=''>
+              <relation connection='textscan.1egiamq0ioeyyj12a1v8f14kr7xp' name='01_demand_trend.csv' table='[01_demand_trend#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='date' name='month' ordinal='0' />
+                  <column datatype='string' name='job_title_short' ordinal='1' />
+                  <column datatype='integer' name='postings' ordinal='2' />
+                  <column datatype='integer' name='prev_month_postings' ordinal='3' />
+                  <column datatype='integer' name='monthly_changes' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD' table='[Extract].[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]' type='table' />
+            </properties>
+          </object>
+          <object caption='02_demand_skills.csv' id='02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8'>
+            <properties context=''>
+              <relation connection='textscan.1egiamq0ioeyyj12a1v8f14kr7xp' name='02_demand_skills.csv' table='[02_demand_skills#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='string' name='job_title_short' ordinal='0' />
+                  <column datatype='string' name='skills' ordinal='1' />
+                  <column datatype='integer' name='demand_counts' ordinal='2' />
+                  <column datatype='integer' name='total_postings' ordinal='3' />
+                  <column datatype='real' name='skill_percentage' ordinal='4' />
+                  <column datatype='integer' name='skills_rank' ordinal='5' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8' table='[Extract].[02_demand_skills.csv_CCF68F4D8D45497D930F5720672FE9E8]' type='table' />
+            </properties>
+          </object>
+          <object caption='03_highest_paying_skills.csv' id='03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5'>
+            <properties context=''>
+              <relation connection='textscan.1egiamq0ioeyyj12a1v8f14kr7xp' name='03_highest_paying_skills.csv' table='[03_highest_paying_skills#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='string' name='job_title_short' ordinal='0' />
+                  <column datatype='string' name='skills' ordinal='1' />
+                  <column datatype='integer' name='salary_postings' ordinal='2' />
+                  <column datatype='real' name='median_salary' ordinal='3' />
+                  <column datatype='integer' name='pay_rank' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5' table='[Extract].[03_highest_paying_skills.csv_FB3311DA6F5E4049AA9E1765873473E5]' type='table' />
+            </properties>
+          </object>
+          <object caption='04_skills_worth_learning_first.csv' id='04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6'>
+            <properties context=''>
+              <relation connection='textscan.1egiamq0ioeyyj12a1v8f14kr7xp' name='04_skills_worth_learning_first.csv' table='[04_skills_worth_learning_first#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='string' name='job_title_short' ordinal='0' />
+                  <column datatype='string' name='skills' ordinal='1' />
+                  <column datatype='integer' name='demand' ordinal='2' />
+                  <column datatype='real' name='demand_prec' ordinal='3' />
+                  <column datatype='real' name='median_salary' ordinal='4' />
+                  <column datatype='integer' name='salary_postings' ordinal='5' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6' table='[Extract].[04_skills_worth_learning_first.csv_59D543A7B8654F8799C778E17D9583F6]' type='table' />
+            </properties>
+          </object>
+          <object caption='05_Australia_job_market.csv' id='05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC'>
+            <properties context=''>
+              <relation connection='textscan.1egiamq0ioeyyj12a1v8f14kr7xp' name='05_Australia_job_market.csv' table='[05_Australia_job_market#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AU' separator=','>
+                  <column datatype='string' name='job_market' ordinal='0' />
+                  <column datatype='string' name='job_title_short' ordinal='1' />
+                  <column datatype='integer' name='postings' ordinal='2' />
+                  <column datatype='integer' name='market_total' ordinal='3' />
+                  <column datatype='real' name='role_perc' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC' table='[Extract].[05_Australia_job_market.csv_B2297E18FD154B12A919A6DC702E05DC]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Demand vs Pay'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Skills Worth Learn First - Demand vs Pay</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_demand_trend' name='federated.0eyekab0rt12t71ek2jpu0wmah9i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0eyekab0rt12t71ek2jpu0wmah9i'>
+            <column caption='High_Demand_Skill_Zone' datatype='string' name='[Calculation_6550420966023168]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='IF SUM([demand_prec]) &gt; WINDOW_AVG(SUM([demand_prec]))&#10;    AND SUM([median_salary]) &gt; WINDOW_AVG(SUM([median_salary]))&#10;THEN &quot;Prioritization Skills&quot;&#10;ELSE &quot;Others&quot;&#10;END'>
+                <table-calc ordering-type='Rows' />
+              </calculation>
+            </column>
+            <column caption='Demand Prec' datatype='real' default-format='n#,##0&quot;%&quot;;-#,##0&quot;%&quot;' name='[demand_prec]' role='measure' type='quantitative' />
+            <column caption='Job Title Short (04 Skills Worth Learning First.Csv)' datatype='string' name='[job_title_short (04_skills_worth_learning_first.csv)]' role='dimension' type='nominal' />
+            <column caption='Median Salary' datatype='real' default-format='c&quot;$&quot;#,##0,K;-&quot;$&quot;#,##0,K' name='[median_salary]' role='measure' type='quantitative' />
+            <column-instance column='[job_title_short (04_skills_worth_learning_first.csv)]' derivation='None' name='[none:job_title_short (04_skills_worth_learning_first.csv):nk]' pivot='key' type='nominal' />
+            <column-instance column='[skills (04_skills_worth_learning_first.csv)]' derivation='None' name='[none:skills (04_skills_worth_learning_first.csv):nk]' pivot='key' type='nominal' />
+            <column caption='Salary Postings (04 Skills Worth Learning First.Csv)' datatype='integer' name='[salary_postings (04_skills_worth_learning_first.csv)]' role='measure' type='quantitative' />
+            <column caption='Skills (04 Skills Worth Learning First.Csv)' datatype='string' name='[skills (04_skills_worth_learning_first.csv)]' role='dimension' type='nominal' />
+            <column-instance column='[demand_prec]' derivation='Sum' name='[sum:demand_prec:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[salary_postings (04_skills_worth_learning_first.csv)]' derivation='Sum' name='[sum:salary_postings (04_skills_worth_learning_first.csv):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_6550420966023168]' derivation='User' name='[usr:Calculation_6550420966023168:nk]' pivot='key' type='nominal'>
+              <table-calc ordering-type='Rows' />
+            </column-instance>
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short (04_skills_worth_learning_first.csv):nk]'>
+            <groupfilter function='member' level='[none:job_title_short (04_skills_worth_learning_first.csv):nk]' member='&quot;Data Analyst&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[usr:Calculation_6550420966023168:nk]'>
+            <groupfilter function='level-members' level='[usr:Calculation_6550420966023168:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short (04_skills_worth_learning_first.csv):nk]</column>
+            <column>[federated.0eyekab0rt12t71ek2jpu0wmah9i].[usr:Calculation_6550420966023168:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:demand_prec:qk]' scope='cols' value='Demand %' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+            <format attr='fill-above' id='refline1' value='#00000000' />
+            <format attr='fill-below' id='refline1' value='#00000000' />
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='title' field='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short (04_skills_worth_learning_first.csv):nk]' value='Job Title'>
+              <formatted-text>
+                <run>Job Title</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <tooltip column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:salary_postings (04_skills_worth_learning_first.csv):qk]' />
+              <text column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:skills (04_skills_worth_learning_first.csv):nk]' />
+              <lod column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:skills (04_skills_worth_learning_first.csv):nk]' />
+              <lod column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[usr:Calculation_6550420966023168:nk]' />
+            </encodings>
+            <reference-line axis-column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:demand_prec:qk]' enable-instant-analytics='true' formula='average' id='refline0' label-type='automatic' probability='95' scope='per-pane' value-column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:demand_prec:qk]' z-order='1' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:demand_prec:qk]</cols>
+      </table>
+      <simple-id uuid='{82DD2E7A-DE52-452F-8F81-D948E7EE08C1}' />
+    </worksheet>
+    <worksheet name='Demand_Trend'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Global Demand for Data Roles (2023 - 2025 June)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_demand_trend' name='federated.0eyekab0rt12t71ek2jpu0wmah9i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0eyekab0rt12t71ek2jpu0wmah9i'>
+            <column caption='Job Title Short' datatype='string' name='[job_title_short]' role='dimension' type='nominal' />
+            <column caption='Month' datatype='date' name='[month]' role='dimension' type='ordinal' />
+            <column caption='Monthly Changes' datatype='integer' name='[monthly_changes]' role='measure' type='quantitative' />
+            <column-instance column='[job_title_short]' derivation='None' name='[none:job_title_short:nk]' pivot='key' type='nominal' />
+            <column caption='Postings' datatype='integer' name='[postings]' role='measure' type='quantitative' />
+            <column-instance column='[monthly_changes]' derivation='Sum' name='[sum:monthly_changes:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[postings]' derivation='Sum' name='[sum:postings:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[month]' derivation='Month-Trunc' name='[tmn:month:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:job_title_short:nk]' member='&quot;Business Analyst&quot;' />
+              <groupfilter function='member' level='[none:job_title_short:nk]' member='&quot;Data Analyst&quot;' />
+              <groupfilter function='member' level='[none:job_title_short:nk]' member='&quot;Data Engineer&quot;' />
+              <groupfilter function='member' level='[none:job_title_short:nk]' member='&quot;Data Scientist&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[tmn:month:qk]' scope='cols' value='Months' />
+            <format attr='title' class='0' field='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:postings:qk]' scope='rows' value='Number of Job Postings' />
+          </style-rule>
+          <style-rule element='legend-title-text'>
+            <format attr='color' field='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short:nk]' value='Job Title'>
+              <formatted-text>
+                <run>Job Title</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='title' field='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short:nk]' value='Job Title'>
+              <formatted-text>
+                <run>Job Title</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+          <style-rule element='tooltip'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short:nk]' />
+              <tooltip column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:monthly_changes:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>Job Title Short:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Months:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.0eyekab0rt12t71ek2jpu0wmah9i].[tmn:month:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Monthly Changes:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:monthly_changes:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Postings:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:postings:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:postings:qk]</rows>
+        <cols>[federated.0eyekab0rt12t71ek2jpu0wmah9i].[tmn:month:qk]</cols>
+      </table>
+      <simple-id uuid='{2BE81179-3F09-4F2A-9E2C-C7B24A439005}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <table>
+        <view>
+          <datasources />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C0BDD4B7-FA44-4920-B2D2-DF59800E98DD}' />
+    </worksheet>
+    <worksheet name='Top_Paying_Skills'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_demand_trend' name='federated.0eyekab0rt12t71ek2jpu0wmah9i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0eyekab0rt12t71ek2jpu0wmah9i'>
+            <column caption='Job Title' datatype='string' name='[job_title_short (03_highest_paying_skills.csv)]' role='dimension' type='nominal' />
+            <column caption='Median Salary' datatype='real' default-format='c&quot;$&quot;#,##0,K;-&quot;$&quot;#,##0,K' name='[median_salary]' role='measure' type='quantitative' />
+            <column-instance column='[job_title_short (03_highest_paying_skills.csv)]' derivation='None' name='[none:job_title_short (03_highest_paying_skills.csv):nk]' pivot='key' type='nominal' />
+            <column-instance column='[skills (03_highest_paying_skills.csv)]' derivation='None' name='[none:skills (03_highest_paying_skills.csv):nk]' pivot='key' type='nominal' />
+            <column caption='Skills (03 Highest Paying Skills.Csv)' datatype='string' name='[skills (03_highest_paying_skills.csv)]' role='dimension' type='nominal' />
+            <column-instance column='[median_salary]' derivation='Sum' name='[sum:median_salary:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short (03_highest_paying_skills.csv):nk]'>
+            <groupfilter function='member' level='[none:job_title_short (03_highest_paying_skills.csv):nk]' member='&quot;Data Analyst&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <computed-sort column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:skills (03_highest_paying_skills.csv):nk]' direction='DESC' using='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:median_salary:qk]' />
+          <slices>
+            <column>[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short (03_highest_paying_skills.csv):nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='title' field='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short (03_highest_paying_skills.csv):nk]' value='Job Title'>
+              <formatted-text>
+                <run>Job Title</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+          <style-rule element='tooltip'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <reference-line axis-column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:median_salary:qk]' enable-instant-analytics='true' formula='average' id='refline0' label='Average Salary' label-type='custom' probability='95' scope='per-pane' value-column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:median_salary:qk]' z-order='1' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#86bcb6' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:skills (03_highest_paying_skills.csv):nk]</rows>
+        <cols>[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:median_salary:qk]</cols>
+        <tooltip-style tooltip-mode='sticky' />
+      </table>
+      <simple-id uuid='{81D48FFD-E0B8-4620-A645-F8B6CE9463B3}' />
+    </worksheet>
+    <worksheet name='Top_Skills'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Top 10 Skills by Role</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='01_demand_trend' name='federated.0eyekab0rt12t71ek2jpu0wmah9i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0eyekab0rt12t71ek2jpu0wmah9i'>
+            <column caption='Job Title Short (02 Demand Skills.Csv)' datatype='string' name='[job_title_short (02_demand_skills.csv)]' role='dimension' type='nominal' />
+            <column-instance column='[job_title_short (02_demand_skills.csv)]' derivation='None' name='[none:job_title_short (02_demand_skills.csv):nk]' pivot='key' type='nominal' />
+            <column-instance column='[skills]' derivation='None' name='[none:skills:nk]' pivot='key' type='nominal' />
+            <column caption='Skill Percentage' datatype='real' default-format='n#,##0.0&quot;%&quot;;-#,##0.0&quot;%&quot;' name='[skill_percentage]' role='measure' type='quantitative' />
+            <column caption='Skills' datatype='string' name='[skills]' role='dimension' type='nominal' />
+            <column-instance column='[skill_percentage]' derivation='Sum' name='[sum:skill_percentage:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short (02_demand_skills.csv):nk]'>
+            <groupfilter function='member' level='[none:job_title_short (02_demand_skills.csv):nk]' member='&quot;Data Scientist&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <computed-sort column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:skills:nk]' direction='DESC' using='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:skill_percentage:qk]' />
+          <slices>
+            <column>[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short (02_demand_skills.csv):nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:skill_percentage:qk]' scope='cols' value='Skill Percentage' />
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='title' field='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short (02_demand_skills.csv):nk]' value='Job Title'>
+              <formatted-text>
+                <run>Job Title</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:skill_percentage:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#69aaa5' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:skills:nk]</rows>
+        <cols>[federated.0eyekab0rt12t71ek2jpu0wmah9i].[sum:skill_percentage:qk]</cols>
+      </table>
+      <simple-id uuid='{8F66B21E-EA3E-4B3A-8EEF-F0948355BB33}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' name='Demand_Trend'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{62CC5497-3690-439C-8E71-19CBF1925612}' />
+    </window>
+    <window class='worksheet' name='Top_Skills'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='dropdown' param='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short (02_demand_skills.csv):nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E3F9291F-BB37-4481-95A1-10C3C764F2D5}' />
+    </window>
+    <window class='worksheet' name='Top_Paying_Skills'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short (03_highest_paying_skills.csv):nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A8E95BB8-F1D8-46EE-AAC0-6D93292A68A3}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Demand vs Pay'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='radiolist' param='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[none:job_title_short (04_skills_worth_learning_first.csv):nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[usr:Calculation_6550420966023168:nk]' type='color' />
+            <card pane-specification-id='0' param='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[usr:Calculation_6550420966023168:nk]' type='shape' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{02784CA8-22BF-4BD5-9815-168C6358A6DF}' />
+    </window>
+    <window class='worksheet' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B0F27F82-0F2E-45B4-A628-DF6D48BCC265}' />
+    </window>
+  </windows>
+</workbook>
