@@ -25,7 +25,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='01_demand_trend' name='textscan.1egiamq0ioeyyj12a1v8f14kr7xp'>
-            <connection class='textscan' directory='/Users/wimansarajakaruna/Documents/Uni Notes/SQL/Data_Jobs/outputs' filename='01_demand_trend.csv' password='' server='' />
+            <connection class='textscan' directory='Data/outputs' filename='01_demand_trend.csv' password='' server='' />
           </named-connection>
         </named-connections>
         <relation type='collection'>
@@ -728,7 +728,7 @@
       <column-instance column='[Calculation_6550420966023168]' derivation='User' name='[usr:Calculation_6550420966023168:nk:2]' pivot='key' type='nominal'>
         <table-calc ordering-field='[federated.0eyekab0rt12t71ek2jpu0wmah9i].[skills (04_skills_worth_learning_first.csv)]' ordering-type='Field' />
       </column-instance>
-      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+      <extract count='-1' enabled='false' object-id='' units='records' user-specific='false'>
         <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/tableau-temp/#TableauTemp_0vpvfye1gn4xn719vr8to1d600td.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/24/2026 11:47:13 PM' username='tableau_internal_user'>
           <relation type='collection'>
             <relation name='01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD' table='[Extract].[01_demand_trend.csv_496DF0E5C5BF446EACFD60D6540CAFAD]' type='table' />
